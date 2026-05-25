@@ -1,0 +1,6 @@
+{
+  "name": "MiGasto",
+  "description": "Una aplicación nativa moderna y minimalista para controlar tus gastos personales con persistencia local Room en Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
